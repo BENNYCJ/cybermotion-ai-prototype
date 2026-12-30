@@ -7,23 +7,23 @@ header img{width:245px;max-width:100%;mix-blend-mode:screen;cursor:pointer}
 nav{display:flex;gap:22px;flex-wrap:wrap}
 nav button,aside button{background:none;border:0;color:#b9c0b9;padding:10px}
 button:hover{color:white}
-button.primary{background:#b5ca96;color:#151b12;border:0;padding:14px 23px;font-weight:bold}
+button.primary{background:#5b91ff;color:#071020;border:0;padding:14px 23px;font-weight:bold}
 button.secondary{background:transparent;border:1px solid #667267;color:#eee;padding:12px 20px}
-small,.eyebrow{font:11px monospace;letter-spacing:2px;color:#a6b79d}
+small,.eyebrow{font:11px monospace;letter-spacing:2px;color:#9faec5}
 h1{font-size:clamp(42px,6vw,85px);line-height:1.02;letter-spacing:-3px;font-weight:500;margin:24px 0}
 h2{font-size:38px;font-weight:500;letter-spacing:-1px}
 h3{font-weight:500}
 p{color:#b6bdb7;line-height:1.7}
  .hero{min-height:550px;padding:100px 5%;background:linear-gradient(90deg,#101313 15%,#101313ed 36%,#10131315 100%),url(../assets/hero.jpg) right center/auto 100% no-repeat}
 .hero p{max-width:510px;font-size:18px}
-.accent{color:#b5ca96}
+.accent{color:#5b91ff}
 .features{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #39413a}
 .features button{text-align:left;background:none;border:0;border-right:1px solid #39413a;color:#eee;padding:28px 5vw}
 .features strong{display:block;font-size:23px;margin:12px 0}
 .shell{display:flex;min-height:650px}
 aside{width:210px;border-right:1px solid #343b36;padding:24px 12px;flex-shrink:0}
 aside button{display:block;text-align:left;width:100%;margin:4px 0}
-aside button.active{background:#283229;border-left:2px solid #b5ca96;color:white}
+aside button.active{background:#1a263a;border-left:2px solid #5b91ff;color:white}
 main{padding:40px;max-width:1100px;flex:1;min-width:0}
 label{display:block;color:#c4cbc4}
 input:not([type=checkbox]),textarea,select{display:block;width:100%;padding:13px;background:#191f1b;border:1px solid #465047;color:#eee;margin:8px 0 20px}
@@ -34,8 +34,8 @@ textarea{min-height:120px}
 .preview{min-height:220px;display:grid;place-items:center;background:radial-gradient(ellipse,#35483a,#101513)}
 .steps{display:flex;gap:6px;flex-wrap:wrap}
 .steps button{padding:10px;background:#202822;color:#c7d0c4;border:1px solid #465047}
-.steps button.active{border-color:#b5ca96;color:#b5ca96}
-.notice{padding:15px;border-left:2px solid #b5ca96;background:#202a22;margin-top:20px}
+.steps button.active{border-color:#5b91ff;color:#5b91ff}
+.notice{padding:15px;border-left:2px solid #5b91ff;background:#1b2739;margin-top:20px}
 footer{padding:20px 4%;border-top:1px solid #343b36;display:flex;justify-content:space-between;gap:10px}
  @media(max-width:700px){aside{width:105px;padding:12px 3px}
 aside button{font-size:12px}
@@ -46,3 +46,10 @@ header img{width:205px}
 footer{flex-wrap:wrap}
 }
 
+
+/* Metallic CyberMOTN AI brand refresh — layout and demo behavior unchanged. */
+header .brand{display:inline-flex;align-items:center;gap:11px;background:none;border:0;padding:0;color:#f2f5fb;text-align:left;flex:none}
+header .brand img{width:58px;height:58px;object-fit:contain;mix-blend-mode:normal;display:block}
+.brand-wordmark{font-size:21px;font-weight:700;letter-spacing:-.5px;white-space:nowrap;line-height:1.15}.brand-wordmark span{color:#4b8cff}.brand-wordmark small{display:block;font-size:8px;letter-spacing:1.25px;color:#b0b9c8;margin-top:5px}
+header .brand:focus-visible{outline:2px solid #4b8cff;outline-offset:5px}
+@media(max-width:700px){header .brand img{width:48px;height:48px}.brand-wordmark{font-size:18px}.brand-wordmark small{font-size:7px}}
